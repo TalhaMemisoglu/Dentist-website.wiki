@@ -2,7 +2,7 @@
 
 We held meetings to form our group and discuss our expectations from one another. After reaching an agreement, we officially formed our group.
 
-### Team Members
+**Team Members**
 * Talha Memisoglu 
 * Helin Saygili 
 * Ahmet Mucahit Gunduz 
