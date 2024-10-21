@@ -41,6 +41,12 @@ _(At the beginning of the sprint, some design and text mistakes were corrected, 
 
 ## Project Status
 
+* We decided to use _**MICROSOFT TEAMS**_ for our communication. Microsoft Teams is essential for our project as it enhances communication and collaboration, allowing us to chat, share files, and hold video meetings seamlessly. Since we already use it for school, we can easily integrate it into our project workflow for better coordination and teamwork.
+
+* We decided to use _**GITHUB**_. GitHub is crucial for our project because it offers version control, seamless collaboration, issue tracking, and integration with CI/CD tools, enhancing our workflow and project management.
+
+* We decided to use _**JIRA**_. Jira is vital for our project as it provides robust task management, allowing us to create, track, and prioritize issues efficiently. It supports agile methodologies, facilitates team collaboration, and offers insights through customizable reports, improving our overall project organization and progress tracking.
+
 ### Front-end
 
 * As a front-end team, after conducting research on various frontend libraries, we have decided to proceed with _**REACT**_. We have learned that React utilizes components, which provides a straightforward method to decompose our project into smaller, manageable parts. Additionally, we appreciate that React has a large community, offering numerous tutorials and examples for guidance. Its flexibility and relative simplicity compared to other options, such as Angular, have made us more comfortable selecting it for our project, even as we continue to familiarize ourselves with its features.
