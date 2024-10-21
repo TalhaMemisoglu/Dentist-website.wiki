@@ -55,7 +55,7 @@ _(At the beginning of the sprint, some design and text mistakes were corrected, 
 
 ### Back-end
 
-* As the backend team, we have decided to use _**DJANGO**_ because of its robust built-in features, such as the admin interface, authentication system, and ORM, which streamline development. Additionally, Django’s scalability, security, and well-documented framework make it an ideal choice for efficiently building and maintaining web applications.
+* As a backend team, we have decided to use _**DJANGO**_ because of its robust built-in features, such as the admin interface, authentication system, and ORM, which streamline development. Additionally, Django’s scalability, security, and well-documented framework make it an ideal choice for efficiently building and maintaining web applications.
 * We have decided to use _**MYSQL**_ as the database because of our teacher's advice, requirement and it's ease of use.
 * We learned and trained in back-end tools that we have chosen.
 * We decided which features the website will have on the back-end according to customer requests.
