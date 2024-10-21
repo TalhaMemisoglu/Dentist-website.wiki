@@ -39,6 +39,10 @@ _(At the beginning of the sprint, some design and text mistakes were corrected, 
 
 ![image](https://github.com/user-attachments/assets/32efe65d-e4e9-4f0a-9934-2663a6146695)
 
+### Daily Scrums
+
+We held six meetings during this sprint for daily scrums.
+
 ## Project Status
 
 * We decided to use _**MICROSOFT TEAMS**_ for our communication. Microsoft Teams is essential for our project as it enhances communication and collaboration, allowing us to chat, share files, and hold video meetings seamlessly. Since we already use it for school, we can easily integrate it into our project workflow for better coordination and teamwork.
@@ -65,6 +69,6 @@ _(At the beginning of the sprint, some design and text mistakes were corrected, 
 * 190 story point has been completed.
 
 # Sprint Retrospective
-
-
-
+* The number of story points was too high. It was decided to reduce these points, and the adjustment will be made in the next sprint.
+* Child issues were confusing and hard to follow, so it was decided to remove them.
+* A few communication issues on the front-end side were resolved.
