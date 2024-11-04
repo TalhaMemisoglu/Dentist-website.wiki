@@ -12,4 +12,4 @@ This sprint includes revising and completing the work from the previous sprint. 
 * Implementing e-mail verification and notification for upcoming appointment.
 
 ### Story point estimated to be completed in this sprint
-* 54 story points _**(It was decided to reduce our workload in previous [sprint retrospective ](https://github.com/TalhaMemisoglu/Dentist-Web-Site/wiki/Sprint-2-(21.10%E2%80%9004.11.2024)#sprint-retrospective) and because of our upcoming midterms)**_
+* 52 story points _**(It was decided to reduce our workload in previous [sprint retrospective ](https://github.com/TalhaMemisoglu/Dentist-Web-Site/wiki/Sprint-2-(21.10%E2%80%9004.11.2024)#sprint-retrospective) and because of our upcoming midterms)**_
