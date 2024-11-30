@@ -41,18 +41,18 @@ We held six meetings during this sprint for daily scrums.
 
 ### Front-end
 
-* We completed most of the design of the homepage, contact page, services page and other features in main pages.
-* We designed dummy login and register page for helping backend team when they are coding.
+*Designed and implemented the appointment page layout and functionality.
+*Worked on the overall structure and design consistency of the website.
 
 ### Back-end
 
-* As a backend team, we implemented most of backend side of appointment feature and user authentication.
+*As a backend team, we completed the login and registration functionality and handled the database for the appointment feature and user authentication.
 
 # Sprint Review
-* At the end of the sprint, we completed nearly all design of main pages of website and implemented most of backend side of appointment feature and user authentication.
+* At the end of the sprint, we completed the design of the appointment pages and made improvements to the login and registration functionality.
 * Tasks that couldn't be completed were carried over to the next sprint.
-* 47 story points has been completed and 10 story points are halfway done.
+* 40 story points has been completed and 10 story points are halfway done.
 
 # Sprint Retrospective
 * The workload for this sprint was too high, and we struggled to adapt to this heavy schedule. It was decided to reduce the workload.
-* A communication issues on the front-end side were resolved.
+* A communication issues on the front-end side and back-end side were resolved.
