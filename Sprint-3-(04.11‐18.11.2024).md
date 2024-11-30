@@ -54,5 +54,5 @@ We held six meetings during this sprint for daily scrums.
 * 40 story points has been completed and 10 story points are halfway done.
 
 # Sprint Retrospective
-* The workload for this sprint was too high, and we struggled to adapt to this heavy schedule. It was decided to reduce the workload.
+*Due to the midterms and assignments, we struggled to keep up with the workload. It was decided to reduce the workload.
 * A communication issues on the front-end side and back-end side were resolved.
