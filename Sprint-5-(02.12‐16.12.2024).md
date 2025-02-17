@@ -21,7 +21,7 @@ We completed Sprint 5 on December 16, 2024. You can see what we have accomplishe
 # Documentations About This Sprint
 
 ### Sprint Backlog
-![image](https://github.com/user-attachments/assets/a0914716-dbfd-401b-88d6-701e69013522)
+![image](https://github.com/user-attachments/assets/f7ffe945-0836-4a2e-a899-58f572ac41e2)
 
 ### Burnup Chart
 ![image](https://github.com/user-attachments/assets/a62a003e-43e3-4928-823c-f305f1d22461)
