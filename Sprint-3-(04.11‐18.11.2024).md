@@ -55,4 +55,7 @@ We held six meetings during this sprint for daily scrums.
 
 # Sprint Retrospective
 * Due to the midterms and assignments, we struggled to keep up with the workload. It was decided to reduce the workload.
-* A communication issues on the front-end side and back-end side were resolved.
+* We decided to conduct the sprint retrospective in more detail.
+* We provided constructive criticism to each team member based on their weaknesses and we made self-criticism.
+* We decided to be clearer and more transparent in reporting and communication.
+* We decided to close the separate WhatsApp groups for the backend and frontend teams. Instead, we merged them to ensure better communication between both teams.
