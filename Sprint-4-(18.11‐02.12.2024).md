@@ -16,7 +16,7 @@ This sprint includes starting and making the admin panel and user profile functi
 * 62 story points
 
 ***
-We completed Sprint 4 on November 18, 2024. You can see what we have accomplished and what we decided in this sprint in the documentation below.
+We completed Sprint 4 on December 2, 2024. You can see what we have accomplished and what we decided in this sprint in the documentation below.
 ***
 
 # Documentations About This Sprint
