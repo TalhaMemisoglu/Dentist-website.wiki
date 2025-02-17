@@ -1,6 +1,9 @@
 [Home](https://github.com/TalhaMemisoglu/Dentist-website/wiki)
+
 [Before Sprints](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Before-Sprints)
+
 [Sprint 1 (7.10.‐21.10.2024)](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Sprint-1-(7.10.%E2%80%9021.10.2024))
+
 [Sprint 2 (21.10‐04.11.2024)](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Sprint-2-(21.10%E2%80%9004.11.2024))
 [Sprint 3 (04.11‐18.11.2024)](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Sprint-3-(04.11%E2%80%9018.11.2024))
 [Sprint 4 (18.11‐02.12.2024)](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Sprint-4-(18.11%E2%80%9002.12.2024))
