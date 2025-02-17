@@ -59,4 +59,5 @@ We held six meetings during this sprint for daily scrums.
 * We provided constructive criticism to each team member based on their weaknesses and we made self-criticism.
 * We decided to be clearer and more transparent in reporting and communication.
 * We decided to close the separate WhatsApp groups for the backend and frontend teams. Instead, we merged them to ensure better communication between both teams.
+* From now on, writing reports in GitHub and tasks in Jira will be the product owner's responsibility.
 * We decided to add the product owner's tasks to Jira as individual tasks.
