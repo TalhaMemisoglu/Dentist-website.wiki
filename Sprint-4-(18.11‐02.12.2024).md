@@ -53,6 +53,7 @@ We held five meetings during this sprint for daily scrums due to midterms.
 * 44 story points has been completed and 16 story points are halfway done.
 
 # Sprint Retrospective
+* We conducted the sprint retrospective in more detail.
 * We saw that we are improving ourselves based on the problems we encountered in the [previous sprint retrospective.](https://github.com/TalhaMemisoglu/Dentist-website/wiki/Sprint-3-(04.11%E2%80%9018.11.2024)#sprint-retrospective) 
 * We will continue to work on enhancing communication and ensuring clarity.
 * Due to some problems, we couldn't complete all story points as we thought. We will try to make better plans for future sprints.
