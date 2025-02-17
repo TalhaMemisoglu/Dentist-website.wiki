@@ -31,7 +31,7 @@ We completed Sprint 5 on December 16, 2024. You can see what we have accomplishe
 
 ### Daily Scrums
 
-We held six meetings during this sprint for daily scrums due to midterms.
+We held six meetings during this sprint for daily scrums.
 
 ## Project Status
 
