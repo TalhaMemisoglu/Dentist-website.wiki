@@ -30,7 +30,7 @@ We completed Sprint 3 on November 18, 2024. You can see what we have accomplishe
 
 
 ### Cumulative Flow Diagram
-<img width="1210" alt="Ekran Resmi 2024-11-30 16 11 39" src="https://github.com/user-attachments/assets/c08d2cea-79c9-4e12-b84b-1bbf955d4008">
+![image](https://github.com/user-attachments/assets/68cd0ddf-f9c9-4786-9e4a-76ca20524a16)
 
 
 ### Daily Scrums
@@ -41,12 +41,12 @@ We held six meetings during this sprint for daily scrums.
 
 ### Front-end
 
-*Designed and implemented the appointment page layout and functionality.
-*Worked on the overall structure and design consistency of the website.
+* Designed and implemented the appointment page layout and functionality.
+* Worked on the overall structure and design consistency of the website.
 
 ### Back-end
 
-*As a backend team, we completed the login and registration functionality and handled the database for the appointment feature and user authentication.
+* As a backend team, we completed the login and registration functionality and handled the database for the appointment feature and user authentication.
 
 # Sprint Review
 * At the end of the sprint, we completed the design of the appointment pages and made improvements to the login and registration functionality.
@@ -54,5 +54,5 @@ We held six meetings during this sprint for daily scrums.
 * 40 story points has been completed and 10 story points are halfway done.
 
 # Sprint Retrospective
-*Due to the midterms and assignments, we struggled to keep up with the workload. It was decided to reduce the workload.
+* Due to the midterms and assignments, we struggled to keep up with the workload. It was decided to reduce the workload.
 * A communication issues on the front-end side and back-end side were resolved.
