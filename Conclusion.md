@@ -3,15 +3,15 @@ We completed nearly all the features of our project as initially planned, but th
 
 # Reports
 
-### Report 1
+### [Report 1](https://github.com/TalhaMemisoglu/Dentist-website/blob/main/Reports/ReadMe_Report1(75).pdf)
 * Feedback from our instructor : "Your use case diagram is incorrect. The rest is very good."
 * Grade : 75 (-25 from use case diagrams)
 
-### Report 2
+### [Report 2](https://github.com/TalhaMemisoglu/Dentist-website/blob/main/Reports/ReadMe_Report2(93).pdf)
 * Feedback from our instructor : "The use cases are fine this time. In the sequence diagram, transitions should be with methods, and objects should be in between."
 * Grade : 93 (-7 from sequence diagrams)
 
-### Report 3
+### [Report 3](https://github.com/TalhaMemisoglu/Dentist-website/blob/main/Reports/ReadMe_Report3(not%20announced).pdf)
 * We didn't receive feedback for Report 3, so we're unsure of what it means.
 * Grade wasn't announced by our instructor.
 
